@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    tables:
+      - name: ride_events
+      - name: dead_letter_queue
+
+  - name: silver_raw
+    schema: silver
+    tables:
+      - name: surge_zones

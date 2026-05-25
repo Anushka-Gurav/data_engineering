@@ -1,0 +1,12 @@
+rideguard:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      port: 5432
+      user: rideguard
+      password: rideguard123
+      dbname: rideguard_db
+      schema: gold
+      threads: 2
